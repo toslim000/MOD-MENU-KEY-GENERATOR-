@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TEXXON MODS KEY GENERATOR - Neon Style</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        :root {
+            --neon-blue: #00d4ff;
+            --neon-purple: #9d00ff;
+            --neon-pink: #ff00e1;
+            --dark-bg: #0a0a0a;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Orbitron', sans-serif;
+        }
+
+        body {
+            background-color: var(--dark-bg);
+            color: white;
+            min-height: 100vh;
+            overflow-x: hidden;
+            position: relative;
+        }
+
+        .bg-animation {
+            position: fixed;
+            width: 100%;
+            height: 100%;
+            top: 0;
+            left: 0;
+            z-index: -1;
+            background: linear-gradient(45deg, #0a0a0a, #1a0033);
+            overflow: hidden;
+        }
+
+        .bg-animation::before {
+            content: '';
+            position: absolute;
+            width: 200%;
+            height: 200%;
+            top: -50%;
+            left: -50%;
+            background: radial-gradient(circle, rgba(157, 0, 255, 0.1) 0%, rgba(0, 212, 255, 0.05) 50%, transparent 70%);
+            animation: rotate 30s linear infinite;
+        }
+
+        @keyframes rotate {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        .neon-grid {
+            position: fixed;
+            width: 100%;
+            height: 100%;
+            top: 0;
+            left: 0;
+            z-index: -1;
+            background-image: 
+                linear-gradient(rgba(0, 212, 255, 0.1) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(0, 212, 255, 0.1) 1px, transparent 1px);
+            background-size: 50px 50px;
+            animation: grid-move 10s linear infinite;
+        }
+
+        @keyframes grid-move {
+            0% { transform: translate(0, 0); }
+            100% { transform: translate(50px, 50px); }
+        }
+
+        header {
+            padding: 20px 0;
+            text-align: center;
+            position: relative;
+            z-index: 10;
+        }
+
+        .logo {
+            font-size: 2.5rem;
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            background: linear-gradient(45deg, var(--neon-blue), var(--neon-purple), var(--neon-pink));
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            text-shadow: 0 0 15px rgba(0, 212, 255, 0.5);
+            animation: glow 2s ease-in-out infinite alternate;
+        }
+
+        @keyframes glow {
+            from { filter: drop-shadow(0 0 10px rgba(0, 212, 255, 0.5)); }
+            to { filter: drop-shadow(0 0 20px rgba(157, 0, 255, 0.8)); }
+        }
+
+        .container-main {
+            max-width: 900px;
+            margin: 50px auto;
+            padding: 20px;
+            position: relative;
+            z-index: 10;
+        }
+
+        .neon-card {
+            background: rgba(20, 20, 40, 0.7);
+            border-radius: 15px;
+            padding: 30px;
+            border: 1px solid rgba(0, 212, 255, 0.3);
+            box-shadow: 
+                0 0 20px rgba(0, 212, 255, 0.2),
+                inset 0 0 20px rgba(157, 0, 255, 0.1);
+            backdrop-filter: blur(10px);
+            margin-bottom: 30px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .neon-card::before {
+            content: '';
+            position: absolute;
+            top: -2px;
+            left: -2px;
+            right: -2px;
+            bottom: -2px;
+            background: linear-gradient(45deg, var(--neon-blue), var(--neon-purple), var(--neon-pink));
+            border-radius: 15px;
+            opacity: 0.5;
+            z-index: -1;
+            filter: blur(10px);
+        }
+
+        .card-title {
+            font-size: 1.8rem;
+            margin-bottom: 20px;
+            text-align: center;
+            color: var(--neon-blue);
+            text-shadow: 0 0 10px rgba(0, 212, 255, 0.7);
+        }
+
+        .neon-btn {
+            display: block;
+            width: 100%;
+            padding: 15px;
+            background: linear-gradient(45deg, var(--neon-blue), var(--neon-purple));
+            border: none;
+            border-radius: 50px;
+            color: white;
+            font-size: 1.2rem;
+            font-weight: bold;
+            cursor: pointer;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            transition: all 0.3s;
+            position: relative;
+            overflow: hidden;
+            box-shadow: 0 0 15px rgba(0, 212, 255, 0.5);
+        }
+
+        .neon-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 5px 20px rgba(0, 212, 255, 0.7);
+        }
+
+        .neon-btn:active {
+            transform: translateY(1px);
+        }
+
+        .neon-btn::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+            transition: 0.5s;
+        }
+
+        .neon-btn:hover::before {
+            left: 100%;
+        }
+
+        .key-display {
+            background: rgba(10, 10, 30, 0.8);
+            border: 1px solid var(--neon-purple);
+            border-radius: 10px;
+            padding: 20px;
+            margin: 20px 0;
+            text-align: center;
+            min-height: 80px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: 'Courier New', monospace;
+            font-size: 1.3rem;
+            color: var(--neon-pink);
+            box-shadow: inset 0 0 10px rgba(157, 0, 255, 0.3);
+            word-break: break-all;
+        }
+
+        .status-message {
+            padding: 15px;
+            border-radius: 10px;
+            margin-top: 20px;
+            text-align: center;
+            font-weight: bold;
+            display: none;
+        }
+
+        .status-success {
+            background: rgba(0, 255, 100, 0.2);
+            border: 1px solid rgba(0, 255, 100, 0.5);
+            color: #00ff64;
+            box-shadow: 0 0 10px rgba(0, 255, 100, 0.3);
+        }
+
+        .status-error {
+            background: rgba(255, 50, 50, 0.2);
+            border: 1px solid rgba(255, 50, 50, 0.5);
+            color: #ff3232;
+            box-shadow: 0 0 10px rgba(255, 50, 50, 0.3);
+        }
+
+        .loading {
+            display: none;
+            text-align: center;
+            margin: 20px 0;
+        }
+
+        .loading-spinner {
+            width: 50px;
+            height: 50px;
+            border: 3px solid rgba(0, 212, 255, 0.3);
+            border-top: 3px solid var(--neon-blue);
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+            margin: 0 auto;
+        }
+
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        .stats-container {
+            display: flex;
+            justify-content: space-around;
+            margin: 30px 0;
+        }
+
+        .stat-box {
+            text-align: center;
+            padding: 15px;
+            background: rgba(20, 20, 40, 0.7);
+            border-radius: 10px;
+            border: 1px solid rgba(0, 212, 255, 0.3);
+            min-width: 150px;
+        }
+
+        .stat-value {
+            font-size: 2rem;
+            font-weight: bold;
+            color: var(--neon-blue);
+            text-shadow: 0 0 10px rgba(0, 212, 255, 0.7);
+        }
+
+        .stat-label {
+            font-size: 0.9rem;
+            color: rgba(255, 255, 255, 0.7);
+            margin-top: 5px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            color: rgba(255, 255, 255, 0.5);
+            font-size: 0.9rem;
+            position: relative;
+            z-index: 10;
+        }
+
+        @media (max-width: 768px) {
+            .logo {
+                font-size: 2rem;
+            }
+            
+            .stats-container {
+                flex-direction: column;
+                gap: 15px;
+            }
+            
+            .stat-box {
+                width: 100%;
+            }
+        }
+
+        @import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&display=swap');
+    </style>
+</head>
+<body>
+    <div class="bg-animation"></div>
+    <div class="neon-grid"></div>
+    
+    <header>
+        <div class="container">
+            <h1 class="logo">TEXXON MODS KEY GENERATOR</h1>
+        </div>
+    </header>
+
+    <main class="container-main">
+        <div class="neon-card">
+            <h2 class="card-title">Generate Your Key</h2>
+            
+            <div class="stats-container">
+                <div class="stat-box">
+                    <div class="stat-value" id="availableKeys">0</div>
+                    <div class="stat-label">Available Keys</div>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-value" id="generatedKeys">0</div>
+                    <div class="stat-label">Generated Today</div>
+                </div>
+            </div>
+            
+            <div class="key-display" id="keyDisplay">
+                Your key will appear here
+            </div>
+            
+            <button class="neon-btn" id="generateBtn">
+                <i class="fas fa-key"></i> Generate Key
+            </button>
+            
+            <div class="loading" id="loading">
+                <div class="loading-spinner"></div>
+                <p>Generating your key...</p>
+            </div>
+            
+            <div class="status-message" id="statusMessage"></div>
+        </div>
+        
+        <div class="neon-card">
+            <h2 class="card-title">How It Works</h2>
+            <p style="line-height: 1.8;">
+                Our key generation system provides unique keys for your application. All keys are supplied and managed by the system administrator. Simply click the "Generate Key" button to receive a new key. Each key can only be used once and will be assigned to the first user who generates it. If all keys have been used, you'll see a "Key not available" message until new keys are added by the administrator.
+            </p>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2023 TEXXON MODS KEY GENERATOR System. All rights reserved.</p>
+    </footer>
+
+    <!-- Firebase SDK -->
+    <script src="https://www.gstatic.com/firebasejs/9.6.1/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.6.1/firebase-database-compat.js"></script>
+    
+    <script>
+        // এখানে আপনার Firebase কনফিগারেশন বসাবেন
+        const firebaseConfig = {
+              apiKey: "AIzaSyCcI8Ua0jlQ2KBYE_2-RNIaVTGfkG4gcrI",
+            authDomain: "mod-menu-key-maker.firebaseapp.com",
+            databaseURL: "https://mod-menu-key-maker-default-rtdb.firebaseio.com",
+            projectId: "mod-menu-key-maker",
+            storageBucket: "mod-menu-key-maker.firebasestorage.app",
+            messagingSenderId: "1057304237902",
+            appId: "1:1057304237902:web:7966974cdca151a532701f"
+        };
+
+        // Initialize Firebase
+        firebase.initializeApp(firebaseConfig);
+        const database = firebase.database();
+
+        // DOM elements
+        const generateBtn = document.getElementById('generateBtn');
+        const keyDisplay = document.getElementById('keyDisplay');
+        const loading = document.getElementById('loading');
+        const statusMessage = document.getElementById('statusMessage');
+        const availableKeysElement = document.getElementById('availableKeys');
+        const generatedKeysElement = document.getElementById('generatedKeys');
+
+        // Update statistics
+        function updateStats() {
+            database.ref('availableKeys').once('value')
+                .then(snapshot => {
+                    const keys = snapshot.val();
+                    const count = keys ? Object.keys(keys).length : 0;
+                    availableKeysElement.textContent = count;
+                })
+                .catch(error => {
+                    console.error("Error getting available keys count:", error);
+                });
+
+            const today = new Date().toISOString().split('T')[0];
+            database.ref('generatedKeys/' + today).once('value')
+                .then(snapshot => {
+                    const keys = snapshot.val();
+                    const count = keys ? Object.keys(keys).length : 0;
+                    generatedKeysElement.textContent = count;
+                })
+                .catch(error => {
+                    console.error("Error getting generated keys count:", error);
+                });
+        }
+
+        // Generate key function
+        function generateKey() {
+            loading.style.display = 'block';
+            statusMessage.style.display = 'none';
+            
+            database.ref('availableKeys').limitToFirst(1).once('value')
+                .then(snapshot => {
+                    if (snapshot.exists()) {
+                        const keys = snapshot.val();
+                        const keyId = Object.keys(keys)[0];
+                        const keyObject = keys[keyId];
+                        
+                        // সঠিকভাবে কী ভ্যালু বের করে নেওয়া
+                        const keyValue = keyObject.value || keyObject;
+                        
+                        const updates = {};
+                        updates['availableKeys/' + keyId] = null;
+                        
+                        const today = new Date().toISOString().split('T')[0];
+                        updates['usedKeys/' + keyId] = {
+                            value: keyValue,
+                            generatedAt: firebase.database.ServerValue.TIMESTAMP,
+                            date: today
+                        };
+                        
+                        updates['generatedKeys/' + today + '/' + keyId] = {
+                            value: keyValue,
+                            generatedAt: firebase.database.ServerValue.TIMESTAMP
+                        };
+                        
+                        database.ref().update(updates)
+                            .then(() => {
+                                loading.style.display = 'none';
+                                keyDisplay.textContent = keyValue;
+                                showStatus('Key generated successfully!', 'success');
+                                updateStats();
+                            })
+                            .catch(error => {
+                                loading.style.display = 'none';
+                                console.error("Error generating key:", error);
+                                showStatus('Error generating key. Please try again.', 'error');
+                            });
+                    } else {
+                        loading.style.display = 'none';
+                        keyDisplay.textContent = 'Key not available';
+                        showStatus('No keys available at the moment. Please check back later.', 'error');
+                    }
+                })
+                .catch(error => {
+                    loading.style.display = 'none';
+                    console.error("Error checking for available keys:", error);
+                    showStatus('Error checking for available keys. Please try again.', 'error');
+                });
+        }
+
+        // Show status message
+        function showStatus(message, type) {
+            statusMessage.textContent = message;
+            statusMessage.className = 'status-message status-' + type;
+            statusMessage.style.display = 'block';
+            
+            setTimeout(() => {
+                statusMessage.style.display = 'none';
+            }, 5000);
+        }
+
+        // Event listeners
+        generateBtn.addEventListener('click', generateKey);
+
+        // Initial stats update
+        updateStats();
+        
+        // Update stats every 30 seconds
+        setInterval(updateStats, 30000);
+    </script>
+</body>
+</html>
